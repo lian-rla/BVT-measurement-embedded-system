@@ -187,6 +187,7 @@ AVI = mean(slopes) × 10
 - Maxim Integrated, *MAX30102 High-Sensitivity Pulse Oximeter and Heart-Rate Sensor* Datasheet
 - Takazawa, K. et al., "Assessment of Vasoactive Agents and Vascular Aging by the Second Derivative of Photoplethysmogram Waveform," *Hypertension*, 1998
 - Bortolotto, L.A. et al., "Assessment of Vascular Aging and Atherosclerosis in Hypertensive Subjects: Second Derivative of Photoplethysmogram Versus Pulse Wave Velocity," *Am J Hypertens*, 2000
+- Ahn, J.M., "New Aging Index Using Signal Features of Both Photoplethysmograms and Acceleration Plethysmograms," *Healthcare Informatics Research*, 23(1):53–59, 2017. DOI: [10.4258/hir.2017.23.1.53](https://doi.org/10.4258/hir.2017.23.1.53)
 - FDA 510K Clinical Performance Testing (FibriCheck vs. Kardia)
 
 ---
